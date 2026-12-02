@@ -1,0 +1,46 @@
+# Wijzigingen
+
+## 2 december 2026 · Navy huisstijl en volledig aanbod
+
+Verwerkt op basis van de feedback van Okuré (kleuren, logo, nachtzorg op maat, werkgebied en de toelichting op alle diensten).
+
+### Huisstijl
+- Kleuren uit het palet van Okuré: Midnight blue `#0B1930`, Navy blue `#142B49`, Off-white `#F6F4EF` en Wit. Groen en goud zijn uit de website gehaald.
+- Het brandende raam in de nachtscène blijft het enige warme accent, omdat dat het verhaal van het merk vertelt.
+- Alle kleuren en het lettertype staan in `assets/theme.css`; daar pas je ze in één keer aan.
+- Logo op de site: variant B (alles navy) totdat Okuré een keuze maakt. Zes logovarianten staan in `brand/logo-varianten/` (open `index.html` voor een overzicht op licht en donker).
+- Favicons, app-iconen en deelafbeeldingen (`og-image.jpg`) zijn opnieuw gemaakt in navy.
+
+### Nachtzorg op maat
+- De tijdlijn op de homepage toont geen vaste tijden meer (dus geen 22:00), maar de fases Begin, Wakker, Nacht, Altijd en Einde. De tekst zegt dat de familie de start- en eindtijd kiest.
+- Wakende nachtzorg, tijdelijke crisisnachten, overbruggingszorg en 24-uurszorg staan nu op de site.
+
+### Werkgebied
+- Overal: "voornamelijk Noord-Holland en het Gooi, ook daarbuiten inzetbaar", ook bij de kaart op Over ons en in de gestructureerde gegevens voor Google.
+
+### Volledig aanbod en nieuwe pagina's (NL en EN)
+| Pagina | Inhoud |
+| --- | --- |
+| `nachtzorg.html` | Specialisatie: nachtzorg op maat, crisisnachten, overbrugging, waarom particulier, werkwijze |
+| `24-uurszorg.html` | 24-uurszorg met een vast zorgteam |
+| `zorg-aan-huis.html` | Dag- en avondzorg, crisis- en overbruggingszorg, weekend- en vakantiezorg |
+| `specialistische-zorg.html` | Dementie, Parkinson, palliatieve zorg, herstelzorg |
+| `begeleiding.html` | Mantelzorgondersteuning, gezelschap, afspraken, activiteiten, zorgcoördinatie, familie op afstand |
+| `huishouden-schoonmaak.html` | Huishoudelijke hulp en professionele schoonmaak |
+| `zorgorganisaties.html` | Detachering, met formulier voor een zakelijke offerte (`#offerte`) |
+| `verwijzers.html` | Voor huisartsen, transferverpleegkundigen en casemanagers, met aanmeldformulier |
+| `tarieven.html` | Tariefstructuur en betaalmanieren (particulier, pgb, via zorgorganisatie, zakelijk), zonder bedragen |
+| `werken-bij.html` | Vacatures en sollicitatieformulier |
+| `vragen.html` | Veelgestelde vragen (bijgewerkt: dagzorg wordt nu wel aangeboden) |
+| `contact.html` | Zorg aanvragen, met keuze van de dienst |
+
+### Navigatie en homepage
+- Menu met vijf items en uitklapmenu's (Zorg, Thuis & begeleiding, Zakelijk, Tarieven, Over Okuré) plus de knop "Zorg aanvragen". Op telefoon en tablet een gegroepeerd menu.
+- Homepage: nachtzorg blijft bovenaan. Daaronder "Meer dan de nacht" met nachtzorg en 24-uurszorg als grote blokken en de overige diensten als rustige lijst.
+- Alle formulieren openen voorlopig het e-mailprogramma van de bezoeker. Vul in het `action`-attribuut van het formulier een formulierdienst in (bijvoorbeeld Formspree) om aanvragen direct te ontvangen.
+
+### SEO
+- Eigen titel, beschrijving, canonical en `hreflang` per pagina, kruimelpad en FAQ in de gestructureerde gegevens, en een bijgewerkte `sitemap.xml` met alle 15 pagina's in beide talen.
+
+### Nog nodig van Okuré
+- Logokeuze, eventueel "vanaf"-prijzen, KvK-nummer en adres, klachtenfunctionaris en geschilleninstantie, foto's, het huidige informatieboekje en de verlengdatum van het JouwWeb-pakket.
