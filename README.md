@@ -1,19 +1,30 @@
 # Okuré · website
 
-Particuliere nachtzorg en 24-uurszorg thuis, Noord-Holland en het Gooi.
+Hoogwaardige zorg en ondersteuning thuis, met particuliere nachtzorg als specialisatie. Voornamelijk Noord-Holland en het Gooi, ook daarbuiten.
+
+Zie [CHANGELOG.md](CHANGELOG.md) voor wat er per versie is veranderd, en `brand/logo-varianten/` voor de logo-opties.
 Static site: plain HTML, CSS and a little JavaScript. No build step, no dependencies, no third-party requests.
 
 ## Structure
 
 ```
-index.html            Dutch homepage (day-to-night scene, two sides, the night)
-nachtzorg.html        Nachtzorg: why private, how it works, FAQ
-zorgorganisaties.html Care organisations, referrers, working as a night carer
-over-ons.html         About us, team, werkgebied map
-contact.html          Contact details + form
+index.html                 Homepage: day-to-night scene, night care timeline, services overview, who it's for
+nachtzorg.html             Night care (flagship): tailored hours, crisis nights, bridging care, why private, how it works
+24-uurszorg.html           24-hour care
+zorg-aan-huis.html         Day/evening care, crisis & bridging care, weekend & holiday care
+specialistische-zorg.html  Dementia, Parkinson's, palliative, recovery care
+begeleiding.html           Carer support/respite, companionship, appointments, activities, care coordination, families far away
+huishouden-schoonmaak.html Household help and professional cleaning
+zorgorganisaties.html      Secondment/staffing for care organisations + business quote form (#offerte)
+verwijzers.html            Referrers & partners + referral form
+tarieven.html              Rate structure and ways to pay (private, pgb, via care organisation, business)
+over-ons.html              About, values, team, area map
+werken-bij.html            Careers + application form
+vragen.html                FAQ
+contact.html               Request care + contact form
 privacy.html          Dutch privacy statement (draft, see TODO)
 404.html              Not-found page (absolute /assets paths, served by GitHub Pages for any missing URL)
-en/                   English versions: index, night-care, care-organisations, about-us, contact, privacy, 404
+en/                        English versions of every page
 assets/theme.css      ALL brand colours + fonts (edit here)
 assets/b.css          Layout and components
 assets/b.js           Scroll scene (day to night), sideways hours, back-to-top, form
@@ -37,7 +48,7 @@ The site expects to live at the domain root. On a `username.github.io/repo/` URL
 
 - Unique title + meta description per page and language, canonical, `hreflang` nl-NL / en / x-default
 - Open Graph + Twitter card with share image and alt text
-- JSON-LD: MedicalBusiness (services, area, contact), WebSite, WebPage, FAQPage
+- JSON-LD: MedicalBusiness (services, area, contact), WebSite, WebPage, BreadcrumbList, FAQPage
 - `sitemap.xml` with language alternates, `robots.txt`, 404 set to `noindex`
 - Self-hosted fonts, no cookies or trackers (no cookie banner needed)
 - Lighthouse (mobile, local): Performance 99, Accessibility 96, Best practices 100, SEO 100
