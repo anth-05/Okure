@@ -493,3 +493,11 @@ p,li{text-wrap:pretty}
 @media (min-width:761px) and (max-width:1059px){.words h1{font-size:clamp(2.8rem,6.2vw,4.6rem)}}
 .map .pv{fill:#0d1f3a;stroke:#24406a}
 .map .nh{fill:#3a5f92;stroke:var(--mint)}
+/* v4: nachtzorg SEO sections */
+.prose p{font-size:1.15rem;line-height:1.65;max-width:62ch;margin:0 0 1em}
+.prose p:first-child{font-size:1.3rem;line-height:1.55;color:var(--ink)}
+.duo{display:grid;gap:56px}
+.duo .h2s{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:18px}
+.duo p{max-width:56ch;line-height:1.65}
+@media (min-width:900px){.duo{grid-template-columns:1fr 1fr;gap:72px}.svc-grid.n6{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#vragen .sh{margin-bottom:28px}
