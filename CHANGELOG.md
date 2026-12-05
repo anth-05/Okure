@@ -9,15 +9,17 @@ De pagina Nachtzorg (en de Engelse Night care) is herschreven na een vergelijkin
 | Titel | Particuliere nachtzorg thuis, op maat | Particuliere nachtzorg aan huis, wakend en op maat |
 | H1 | Nachtzorg thuis, op maat | Nachtzorg aan huis, op maat |
 | Uitleg | – | "Wat is nachtzorg aan huis?" met direct antwoord (voor Google en AI-zoekresultaten) |
-| Situaties | – | Dementie en Alzheimer, valrisico, na ziekenhuisopname of operatie, Parkinson, laatste levensfase, mantelzorger ontlasten |
+| Situaties | – | Dementie en Alzheimer, valrisico, na ziekenhuisopname of operatie, mantelzorger ontlasten |
 | Slaapdienst of waakdienst | Eén zin | Vergelijkingstabel; duidelijk dat Okuré wakende nachtzorg levert |
 | Kosten en vergoeding | Alleen een link | Twee blokken: waar de prijs van afhangt (geen bedragen) en pgb (Wlz, Zvw, Wmo) |
 | Veelgestelde vragen | Alleen op de FAQ-pagina | 9 nachtzorgvragen op de pagina zelf |
 | Structured data | WebPage, Breadcrumb | + FAQPage en Service |
 
-Zoekwoorden die de pagina nu afdekt: nachtzorg, nachtzorg thuis, nachtzorg aan huis, particuliere nachtzorg, nachtzorg zonder indicatie, slaapdienst, waakdienst, nachtzorg dementie, nachtzorg Parkinson, nachtzorg na ziekenhuisopname, kosten nachtzorg, nachtzorg vergoeding, pgb, nachtzorg aanvragen, mantelzorger ontlasten, laatste levensfase.
+Zoekwoorden die de pagina nu afdekt: nachtzorg, nachtzorg thuis, nachtzorg aan huis, particuliere nachtzorg, nachtzorg zonder indicatie, slaapdienst, waakdienst, nachtzorg dementie, nachtzorg na ziekenhuisopname, kosten nachtzorg, nachtzorg vergoeding, pgb, nachtzorg aanvragen, mantelzorger ontlasten.
 
-**Door Okuré te bevestigen voor livegang:** dat Parkinson en de laatste levensfase bij het aanbod passen, dat Okuré geen slaapdiensten levert, en dat "vaak binnen 24 tot 48 uur" klopt.
+**Parkinson en palliatieve zorg / laatste levensfase** horen niet bij het aanbod van Okuré en zijn van de hele site gehaald: nachtzorgpagina, Specialistische zorg, menu en homepage.
+
+**Door Okuré te bevestigen voor livegang:** dat Okuré geen slaapdiensten levert, en dat "vaak binnen 24 tot 48 uur" klopt.
 
 ## 2 december 2026 · Navy huisstijl en volledig aanbod
 
