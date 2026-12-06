@@ -1,5 +1,9 @@
 (function(){
-var d=document,r=d.documentElement;r.classList.add('js');
+var d=document,r=d.documentElement;
+// --- anti-clickjacking: GitHub Pages cannot send frame-ancestors / X-Frame-Options,
+// so refuse to render inside another site's frame and break out to the real page.
+if(self!==top){r.style.display='none';try{top.location.replace(self.location.href)}catch(e){}return}
+r.classList.add('js');
 var cs=getComputedStyle(r),T=function(n){return cs.getPropertyValue(n).trim()};
 var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function mix(a,b,t){var x=parseInt(a.slice(1),16),y=parseInt(b.slice(1),16);var c=[16,8,0].map(function(s){return Math.round(((x>>s)&255)*(1-t)+((y>>s)&255)*t)});return 'rgb('+c.join(',')+')'}
@@ -102,7 +106,8 @@ d.querySelectorAll('form.form').forEach(function(f){f.addEventListener('submit',
   [].forEach.call(f.elements,function(el){if(!el.name||seen[el.name])return;
     if(el.type==='radio'){var c=f.querySelector('input[name="'+el.name+'"]:checked');seen[el.name]=1;if(c)lines.push(c.value);return}
     var lab=el.closest('label');var name=lab?lab.childNodes[0].textContent.trim():el.name;
-    if(el.value)lines.push(name+': '+el.value);seen[el.name]=1});
+    var v=String(el.value).slice(0,+el.getAttribute('maxlength')||1500);
+    if(v)lines.push(name+': '+v);seen[el.name]=1});
   location.href='mailto:'+f.dataset.mail+'?subject='+encodeURIComponent(f.dataset.subject)+'&body='+encodeURIComponent(lines.join('\n'));
   var ok=f.querySelector('.ok');if(ok)ok.style.display='block';
 })});

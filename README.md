@@ -53,6 +53,25 @@ The site expects to live at the domain root. On a `username.github.io/repo/` URL
 - Self-hosted fonts, no cookies or trackers (no cookie banner needed)
 - Lighthouse (mobile, local): Performance 99, Accessibility 96, Best practices 100, SEO 100
 
+## Security
+
+Static site: no database, no server code, no cookies, no third-party scripts, so there is nothing for SQL injection to attack and no stored visitor data that could leak from the site itself.
+
+In place:
+- `Content-Security-Policy` (meta tag in every page): only scripts, styles, fonts and images from this domain load; plugins, frames and `<base>` tricks are blocked. **If you add a form service, add its domain to `form-action`** (e.g. `form-action 'self' https://formspree.io`) in every page, or submissions will be blocked.
+- `referrer` policy: other sites only see the domain a visitor came from, never which care page they were reading.
+- Clickjacking guard in `assets/b.js`: the site refuses to render inside another site's frame (GitHub Pages cannot send `X-Frame-Options`).
+- `maxlength` on every form field, and the forms warn against sharing medical details.
+- All external links use `rel="noopener"`; `/.well-known/security.txt` for reporting problems; `/brand/` is `noindex`.
+
+Owner checklist (cannot be done in code):
+- [ ] GitHub: two-factor authentication on the account; Settings > Pages > **Verify the custom domain** (prevents domain takeover) and tick **Enforce HTTPS**.
+- [ ] Registrar: turn on domain lock (transfer lock) and 2FA; add a `CAA` record allowing only `letsencrypt.org`.
+- [ ] Anti-phishing for email: once on own-domain mail, set **SPF, DKIM and DMARC** (`p=quarantine`, later `p=reject`) so nobody can send mail as `@okurezorggroepsolutions.nl`. Also add DMARC `p=reject` + an empty SPF (`v=spf1 -all`) on any domain you own but do not send mail from.
+- [ ] Move away from Gmail for care requests to a business mailbox under a processing agreement (verwerkersovereenkomst, AVG); same for any form service (EU-hosted, with a honeypot/spam filter).
+- [ ] Optional, strongest: put the domain behind Cloudflare (free) to send real HTTP headers: `Strict-Transport-Security`, `X-Content-Type-Options: nosniff`, `frame-ancestors 'none'`, `Permissions-Policy`.
+- [ ] Renew `Expires` in `.well-known/security.txt` before 2027-12-01.
+
 ## TODO before going live (owner / client)
 
 - [ ] Fill in KvK number, address and complaints procedure (Wkkgz: klachtenfunctionaris + geschilleninstantie). Search for `todo` in the HTML.
