@@ -1,5 +1,9 @@
 # Wijzigingen
 
+## 6 december 2026 — Domein is nu okure.nl
+
+Alle verwijzingen naar www.okurezorggroepsolutions.nl zijn vervangen door https://okure.nl: canonical-links, hreflang, Open Graph, structured data, sitemap.xml, robots.txt, security.txt en de README. De site draait op okure.nl (www.okure.nl stuurt door naar okure.nl), dus Google moet daar ook naar verwezen worden.
+
 ## 6 december 2026 — Nieuw logo: woordmerk met maan
 
 Overal op de site staat nu het nieuwe logo (concept I): OKURÉ waarbij de O een maansikkel draagt. De blaadjes zijn verdwenen.

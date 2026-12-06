@@ -39,7 +39,7 @@ sitemap.xml, robots.txt, humans.txt, .nojekyll
 
 1. Push this folder as the root of a repository (branch `main`).
 2. Settings, Pages: Source "Deploy from a branch", branch `main`, folder `/ (root)`.
-3. Custom domain: enter `www.okurezorggroepsolutions.nl` (GitHub creates a `CNAME` file), then tick "Enforce HTTPS".
+3. Custom domain: enter `okure.nl` (GitHub creates a `CNAME` file), then tick "Enforce HTTPS".
 4. At the domain registrar: `CNAME www -> <github-username>.github.io` and the four GitHub `A` records for the bare domain.
 
 The site expects to live at the domain root. On a `username.github.io/repo/` URL without a custom domain, the 404 page loses its styling; everything else works.
@@ -67,7 +67,7 @@ In place:
 Owner checklist (cannot be done in code):
 - [ ] GitHub: two-factor authentication on the account; Settings > Pages > **Verify the custom domain** (prevents domain takeover) and tick **Enforce HTTPS**.
 - [ ] Registrar: turn on domain lock (transfer lock) and 2FA; add a `CAA` record allowing only `letsencrypt.org`.
-- [ ] Anti-phishing for email: once on own-domain mail, set **SPF, DKIM and DMARC** (`p=quarantine`, later `p=reject`) so nobody can send mail as `@okurezorggroepsolutions.nl`. Also add DMARC `p=reject` + an empty SPF (`v=spf1 -all`) on any domain you own but do not send mail from.
+- [ ] Anti-phishing for email: once on own-domain mail, set **SPF, DKIM and DMARC** (`p=quarantine`, later `p=reject`) so nobody can send mail as `@okure.nl`. Also add DMARC `p=reject` + an empty SPF (`v=spf1 -all`) on any domain you own but do not send mail from.
 - [ ] Move away from Gmail for care requests to a business mailbox under a processing agreement (verwerkersovereenkomst, AVG); same for any form service (EU-hosted, with a honeypot/spam filter).
 - [ ] Optional, strongest: put the domain behind Cloudflare (free) to send real HTTP headers: `Strict-Transport-Security`, `X-Content-Type-Options: nosniff`, `frame-ancestors 'none'`, `Permissions-Policy`.
 - [ ] Renew `Expires` in `.well-known/security.txt` before 2027-12-01.

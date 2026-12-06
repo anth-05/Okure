@@ -4,4 +4,4 @@ Disallow: /404.html
 Disallow: /en/404.html
 Disallow: /brand/
 
-Sitemap: https://www.okurezorggroepsolutions.nl/sitemap.xml
+Sitemap: https://okure.nl/sitemap.xml
