@@ -14,6 +14,8 @@ Overal op de site staat nu het nieuwe logo (concept I): OKURÉ waarbij de O een 
 
 Op de privacypagina (NL en EN) staat nu dat Branch bezoeken anoniem meet, zonder cookies en zonder IP-adressen op te slaan. De zin "laadt geen scripts van derden" is weggehaald, omdat de meting dat niet meer waar maakt.
 
+De meetcode van Branch (`site-analytics.js`, site-ID `okure`) staat nu vlak voor `</body>` op alle 32 pagina's (NL en EN). In de Content-Security-Policy van elke pagina zijn `branch.nu` en `www.branch.nu` toegestaan bij `script-src` en `connect-src`, anders blokkeert de browser de meting.
+
 ## 6 december 2026 — Nachtzorgpagina sterker in Google
 
 De pagina Nachtzorg (en de Engelse Night care) is herschreven na een vergelijking met de drie best scorende concurrenten op "nachtzorg" (Omzorg, Senior Service en Zuster Jansen). Wat zij hebben en wij nog niet, staat er nu op, zonder iets te beweren dat Okuré niet waarmaakt.
