@@ -1,5 +1,19 @@
 # Wijzigingen
 
+## 6 december 2026 — Nieuw logo: woordmerk met maan
+
+Overal op de site staat nu het nieuwe logo (concept I): OKURÉ waarbij de O een maansikkel draagt. De blaadjes zijn verdwenen.
+
+- Header: woordmerk zonder ondertitel (wit op de nachtscène, kleur zodra de balk vast wordt).
+- Footer: logo met "PARTICULIERE NACHTZORG", op de Engelse pagina's "PRIVATE NIGHT CARE".
+- In de grote kop op de homepage staat de maan-O in plaats van het blad.
+- Favicons, app-iconen (iPhone, Android, Windows-tegel) en de deelafbeeldingen voor WhatsApp en LinkedIn zijn vervangen.
+- Alle logo's zijn SVG, met de letters omgezet naar vormen, dus ze zien er overal hetzelfde uit. Kleuren: nachtblauw #0B1930, groen #005A53 (op licht), turquoise #5AB3A7 (op donker).
+
+## 6 december 2026 — Privacyverklaring: anonieme bezoekmeting door Branch
+
+Op de privacypagina (NL en EN) staat nu dat Branch bezoeken anoniem meet, zonder cookies en zonder IP-adressen op te slaan. De zin "laadt geen scripts van derden" is weggehaald, omdat de meting dat niet meer waar maakt.
+
 ## 6 december 2026 — Nachtzorgpagina sterker in Google
 
 De pagina Nachtzorg (en de Engelse Night care) is herschreven na een vergelijking met de drie best scorende concurrenten op "nachtzorg" (Omzorg, Senior Service en Zuster Jansen). Wat zij hebben en wij nog niet, staat er nu op, zonder iets te beweren dat Okuré niet waarmaakt.

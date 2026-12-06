@@ -29,7 +29,7 @@ assets/theme.css      ALL brand colours + fonts (edit here)
 assets/b.css          Layout and components
 assets/b.js           Scroll scene (day to night), sideways hours, back-to-top, form
 assets/fonts/         Montserrat (self-hosted, OFL licence)
-assets/logo/          Logo SVGs: horizontaal / gestapeld / beeldmerk / woordmerk, each in kleur / navy / wit
+assets/logo/          Logo "woordmerk met maan" (text as outlines, no font needed): logo (with tagline, -en = English tagline) / woordmerk / beeldmerk, each in kleur / navy / wit; okure-logo-kleur.png for search engines and email
 assets/*.png, favicon.ico, favicon.svg, safari-pinned-tab.svg, site.webmanifest, browserconfig.xml   Icons
 assets/og-image.jpg, og-image-en.jpg   Share images (1200x630) for WhatsApp, Facebook, LinkedIn
 sitemap.xml, robots.txt, humans.txt, .nojekyll
