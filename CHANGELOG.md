@@ -1,5 +1,20 @@
 # Wijzigingen
 
+## 7 december 2026 (laat) — Antwoorden van Ellen verwerkt
+
+| Wat | Waar |
+|---|---|
+| Okuré biedt **waakdiensten én slaapdiensten** (de site zei "geen slaapdienst") | Home, nachtzorg, veelgestelde vragen |
+| Nieuwe pagina **Inwonende zorg** / Live-in care | Menu, home, 24-uurszorg, sitemap, Service- en FAQ-schema |
+| **Individuele waakdiensten** bij intensief toezicht, zo nodig met professionele beveiligers (aanvullend op de zorg) | Nachtzorg |
+| **Verpleging** overdag en 's nachts: wondzorg, medicatietoediening, specialistische handelingen | Nachtzorg, specialistische zorg |
+| Gespecialiseerde verpleegkundigen in **kindzorg en dialyse** | Specialistische zorg (nieuwe titel: Specialistische zorg en verpleging thuis) |
+| **Begeleiding bij ADHD, NAH en beperkingen** door sociaal werkers en persoonlijk begeleiders | Begeleiding |
+| Oprichter **Ellen** op de homepage (foto volgt) | Home |
+| Dagzorg-antwoord bijgewerkt (dag- en avondzorg, 24-uurszorg, inwonende zorg) | FAQ |
+
+Adres blijft op verzoek van Okuré van de site.
+
 ## 7 december 2026 (avond) — Homepage volgens de 9-delige structuur, KvK en klachtenregeling
 
 **Homepage (NL en EN)**, gecontroleerd tegen de 9 delen van de crew (voor de bezoeker én voor Google/AI):
