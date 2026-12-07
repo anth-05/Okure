@@ -1,5 +1,26 @@
 # Wijzigingen
 
+## 7 december 2026 (avond) — Homepage volgens de 9-delige structuur, KvK en klachtenregeling
+
+**Homepage (NL en EN)**, gecontroleerd tegen de 9 delen van de crew (voor de bezoeker én voor Google/AI):
+
+| # | Deel | Was | Nu |
+|---|---|---|---|
+| 2 | Actieknop met risicoverlager | Alleen de belknop | "Geen indicatie nodig. Je krijgt vooraf een offerte." onder de knop |
+| 4 | Hoe het werkt | Ontbrak | "Zo werkt het" in 4 stappen |
+| 6 | Waarom wij | Alleen op nachtzorg | Vergelijkingstabel particulier vs via verzekering/indicatie |
+| 7 | Prijs | Ontbrak | Waar de prijs van afhangt + vergoeding/pgb (geen bedragen, op verzoek) |
+| 8 | FAQ | Schema zonder zichtbare vragen | 8 zichtbare vragen, vragen als echte koppen |
+
+Nog open: echte foto's (deel 3), echte reviews (deel 5), adres (deel 9).
+
+**Hele site**
+- KvK-nummer 42013693 in footer, privacyverklaring en structured data.
+- Klachtenregeling ingevuld: Okuré is aangesloten bij Erisietsmisgegaan.nl (klachtenfunctionaris en geschillencommissie).
+- FAQ-vragen zijn nu koppen (h3) op alle pagina's.
+- Labels boven koppen verwijderd (Impeccable-regel), footerkoppen als h2 (kopvolgorde), contrast taalwissel verbeterd. Lighthouse toegankelijkheid 100 op subpagina's.
+- Selectie, cursor, formulieraccenten en scrollbar in de huisstijlkleuren.
+
 ## 7 december 2026 — Vindbaarheid en vertrouwen
 
 **Titels en koppen**
