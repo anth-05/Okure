@@ -1,5 +1,30 @@
 # Wijzigingen
 
+## 7 december 2026 — Vindbaarheid en vertrouwen
+
+**Titels en koppen**
+
+| Pagina | Nieuwe titel | Nieuwe H1 |
+|---|---|---|
+| Home | Particuliere thuiszorg en nachtzorg in het Gooi | Particuliere nachtzorg en thuiszorg in het Gooi (tagline "Als de rest slaapt…" blijft eronder) |
+| 24-uurszorg | 24-uurszorg thuis in Noord-Holland en het Gooi | 24-uurszorg thuis, dag en nacht |
+| Zorg aan huis | Particuliere zorg aan huis in het Gooi | Particuliere zorg aan huis, wanneer het nodig is |
+| Begeleiding | Respijtzorg, mantelzorgondersteuning en begeleiding | Respijtzorg en begeleiding, ruimte voor de mantelzorger |
+
+Ook de H1's van contact, huishouden, tarieven, verwijzers, werken bij en zorgorganisaties bevatten nu het zoekwoord. Engelse pagina's zijn mee aangepast.
+
+**Inhoud**
+- Nachtzorg: uitleg en een veelgestelde vraag over nachtverpleging (verpleegkundige handelingen door een bevoegde en bekwame verpleegkundige).
+- Nieuwe pagina Klachtenregeling (klachten.html / en/complaints.html) volgens de Wkkgz, gelinkt in de footer. Klachtenfunctionaris en geschilleninstantie nog in te vullen.
+
+**Techniek**
+- Service-schema op alle dienstpagina's (was alleen nachtzorg). FAQPage stond al op home, nachtzorg en vragen; MedicalBusiness (een soort LocalBusiness) op elke pagina.
+- Sitemap krijgt bij elke build de datum van die dag.
+- Generator bijgewerkt met de handmatige wijzigingen van 6 december (okure.nl, CSP, analytics, logo's, maxlength), zodat een nieuwe build ze niet meer overschrijft.
+- ops/: redirectlijst voor het oude domein (Cloudflare Bulk Redirects) en een stappenplan voor Search Console, Google Bedrijfsprofiel en ZorgkaartNederland. Staat op Disallow in robots.txt.
+
+**Nog van Okuré nodig:** KvK-nummer, klachtenfunctionaris, geschilleninstantie, e-mailadres op eigen domein, de plaatsen waar ze werken, of ze inwonende zorg bieden, en bevestiging over nachtverpleging.
+
 ## 6 december 2026 — Domein is nu okure.nl
 
 Alle verwijzingen naar www.okurezorggroepsolutions.nl zijn vervangen door https://okure.nl: canonical-links, hreflang, Open Graph, structured data, sitemap.xml, robots.txt, security.txt en de README. De site draait op okure.nl (www.okure.nl stuurt door naar okure.nl), dus Google moet daar ook naar verwezen worden.

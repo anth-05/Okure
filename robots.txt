@@ -3,5 +3,6 @@ Allow: /
 Disallow: /404.html
 Disallow: /en/404.html
 Disallow: /brand/
+Disallow: /ops/
 
 Sitemap: https://okure.nl/sitemap.xml
