@@ -1,5 +1,13 @@
 # Wijzigingen
 
+## 2026-12-10 · Formulieren versturen echt
+
+- De vier formulieren (zorgaanvraag, verwijzers, zakelijke offerte, sollicitatie; NL en EN) sturen het bericht nu via de server van Branch (`https://www.branch.nu/api/forms/okure`) rechtstreeks per e-mail naar infookure@gmail.com, in plaats van het mailprogramma van de bezoeker te openen.
+- Na versturen: een echte bevestiging. Lukt het niet, dan ziet de bezoeker het telefoonnummer, WhatsApp en een knop om het alsnog via e-mail te sturen.
+- Verborgen spamveld (honeypot) toegevoegd.
+- Privacytekst: formulieren gaan via de server van Branch en worden daar niet bewaard.
+- Let op: werkt pas als het endpoint op branch.nu live staat. Tot dan krijgt de bezoeker de foutmelding met telefoon en WhatsApp.
+
 ## 10 december 2026 — Favicon voor Google
 
 - Extra icon-tags op alle pagina's: 192×192 en 48×48 PNG (Google wil een vierkant icoon van minstens 48×48 px, bij voorkeur een veelvoud van 48). `favicon.ico` (48×48) en de SVG bleven staan.

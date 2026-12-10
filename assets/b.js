@@ -98,17 +98,33 @@ dds.forEach(function(dd){var btn=dd.querySelector('button'),t;
 d.addEventListener('click',function(e){if(!e.target.closest('.dd'))closeDD()});
 d.addEventListener('keydown',function(e){if(e.key==='Escape'&&dds.some(function(x){return x.classList.contains('open')})){var o=dds.filter(function(x){return x.classList.contains('open')})[0];closeDD();o.querySelector('button').focus()}});
 
-// --- forms: compose an email until a form endpoint is set (all named fields)
-d.querySelectorAll('form.form').forEach(function(f){f.addEventListener('submit',function(e){
-  if(f.getAttribute('action')&&f.getAttribute('action')!=='#') return;
-  e.preventDefault();
-  var lines=[],seen={};
-  [].forEach.call(f.elements,function(el){if(!el.name||seen[el.name])return;
-    if(el.type==='radio'){var c=f.querySelector('input[name="'+el.name+'"]:checked');seen[el.name]=1;if(c)lines.push(c.value);return}
+// --- forms: send to Branch's form relay; if that fails, offer phone/WhatsApp or the email fallback
+function collect(f){var data={},lines=[],seen={};
+  [].forEach.call(f.elements,function(el){if(!el.name||seen[el.name])return;seen[el.name]=1;
+    if(el.type==='radio'){var c=f.querySelector('input[name="'+el.name+'"]:checked');if(c){data[el.name]=c.value;lines.push(c.value)}return}
+    var v=String(el.value).slice(0,+el.getAttribute('maxlength')||1500);data[el.name]=v;
+    if(el.name==='website')return;
     var lab=el.closest('label');var name=lab?lab.childNodes[0].textContent.trim():el.name;
-    var v=String(el.value).slice(0,+el.getAttribute('maxlength')||1500);
-    if(v)lines.push(name+': '+v);seen[el.name]=1});
-  location.href='mailto:'+f.dataset.mail+'?subject='+encodeURIComponent(f.dataset.subject)+'&body='+encodeURIComponent(lines.join('\n'));
-  var ok=f.querySelector('.ok');if(ok)ok.style.display='block';
-})});
+    if(v)lines.push(name+': '+v)});
+  return {data:data,lines:lines}}
+function mailFallback(f){var c=collect(f);
+  location.href='mailto:'+f.dataset.mail+'?subject='+encodeURIComponent(f.dataset.subject)+'&body='+encodeURIComponent(c.lines.join('\n'))}
+d.querySelectorAll('form.form').forEach(function(f){
+  var ok=f.querySelector('.ok'),err=f.querySelector('.senderr'),btn=f.querySelector('button[type="submit"]');
+  var fb=f.querySelector('.mailfb');if(fb)fb.addEventListener('click',function(){mailFallback(f)});
+  f.addEventListener('submit',function(e){
+    if(f.getAttribute('action')&&f.getAttribute('action')!=='#')return;
+    e.preventDefault();
+    if(!f.dataset.endpoint||!window.fetch){mailFallback(f);return}
+    var c=collect(f);c.data.form=f.dataset.form;c.data.lang=f.dataset.lang;c.data.page=location.pathname;
+    if(err)err.hidden=true;if(ok)ok.style.display='none';
+    btn.disabled=true;btn.setAttribute('aria-busy','true');
+    fetch(f.dataset.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(c.data)})
+      .then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})
+      .then(function(res){if(!res||!res.success)throw new Error('fail');
+        f.reset();if(ok){ok.style.display='block';ok.focus()}})
+      .catch(function(){if(err){err.hidden=false}else{mailFallback(f)}})
+      .then(function(){btn.disabled=false;btn.removeAttribute('aria-busy')});
+  });
+});
 })();
