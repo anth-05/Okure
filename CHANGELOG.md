@@ -1,5 +1,11 @@
 # Wijzigingen
 
+## 2026-12-11 · Werkgebied: nachtzorg in het Gooi
+
+- Nieuwe pagina nachtzorg-het-gooi.html (EN: night-care-het-gooi.html) voor mensen in het Gooi: Hilversum, Huizen, Bussum, Naarden, Laren, Blaricum en Eemnes, met een getekende regiokaart zonder adrespunt. Okuré werkt daarnaast door heel Nederland, in overleg.
+- In het menu onder Over Okuré, in de sitemap, met FAQ- en Service-schema (areaServed per plaats).
+- Kaart op Over ons: punt 'Okuré' weggehaald en de knop naar OpenStreetMap (met een punt in Zuid-Scharwoude) vervangen door een link naar de nieuwe pagina.
+
 ## 2026-12-11 · Telefoonnummer internationaal
 
 - Op verzoek van Okuré staat het nummer overal als +31 6 84 50 57 63 in plaats van 06 84 50 57 63 (koppen, knoppen, footer, paginatitels van contact, NL en EN). Bel- en WhatsApp-links waren al internationaal.
