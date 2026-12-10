@@ -1,5 +1,9 @@
 # Wijzigingen
 
+## 2026-12-11 · Telefoonnummer internationaal
+
+- Op verzoek van Okuré staat het nummer overal als +31 6 84 50 57 63 in plaats van 06 84 50 57 63 (koppen, knoppen, footer, paginatitels van contact, NL en EN). Bel- en WhatsApp-links waren al internationaal.
+
 ## 2026-12-10 · Formulieren versturen echt
 
 - De vier formulieren (zorgaanvraag, verwijzers, zakelijke offerte, sollicitatie; NL en EN) sturen het bericht nu via de server van Branch (`https://www.branch.nu/api/forms/okure`) rechtstreeks per e-mail naar infookure@gmail.com, in plaats van het mailprogramma van de bezoeker te openen.
