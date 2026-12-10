@@ -25,13 +25,36 @@ GitHub Pages kan geen redirects voor een ander domein doen, en JouwWeb kan niet 
 
 Houd het oude domein minstens een jaar aan, liefst langer.
 
-## 2. Google Search Console
+## 2. Google Search Console (stap voor stap)
 
-1. Voeg een **domeineigendom** `okure.nl` toe en verifieer met het TXT-record bij de registrar.
-2. Dien de sitemap in: `https://okure.nl/sitemap.xml`.
-3. Vraag via URL-inspectie indexering aan voor de homepage en nachtzorg.html.
-4. Voeg ook `okurezorggroepsolutions.nl` toe als domeineigendom.
-5. Staan de 301's? Gebruik dan bij het oude eigendom **Instellingen > Adreswijziging** naar okure.nl.
+De site is technisch klaar: 34 URL's in de sitemap (NL + EN, met hreflang), elke pagina met een eigen canonical, geen noindex behalve de 404, robots.txt laat alles toe behalve /brand/ en /ops/, structured data zonder fouten, en interne links wijzen naar de canonieke adressen (`/` in plaats van `index.html`).
+
+**A. Eigendom toevoegen (eenmalig, ±10 minuten)**
+1. Ga naar https://search.google.com/search-console en kies **Domein** (niet URL-voorvoegsel). Vul `okure.nl` in.
+2. Google geeft een TXT-record (`google-site-verification=...`). Zet dat bij de registrar van okure.nl als TXT-record op `@`.
+3. Klik op Verifiëren (DNS kan tot een paar uur duren). Een domeineigendom dekt http, https, www en alle paden in één keer.
+4. Geen toegang tot de DNS? Kies dan **URL-voorvoegsel** `https://okure.nl/` met de methode **HTML-tag**, plak alleen de code (de `content`-waarde) in `GSC_TOKEN` bovenin `build_b.py`, bouw opnieuw en push. Verifieer daarna.
+5. Voeg het Branch-account toe via Instellingen > Gebruikers en rechten (Volledig).
+
+**B. Sitemap en indexering**
+1. Sitemaps > voer `sitemap.xml` in > Verzenden. Status moet "Gelukt" worden met 34 gevonden URL's.
+2. URL-inspectie > test de live URL en klik **Indexering aanvragen** voor, in deze volgorde:
+   `https://okure.nl/`, `/nachtzorg.html`, `/24-uurszorg.html`, `/inwonende-zorg.html`, `/zorg-aan-huis.html`, `/specialistische-zorg.html`, `/begeleiding.html`, `/tarieven.html`, `/vragen.html`, `/contact.html` (Google staat een beperkt aantal aanvragen per dag toe; de rest vindt Google via de sitemap).
+3. Controleer bij URL-inspectie: "Door Google geselecteerde canonieke URL" = de pagina zelf, en "Mobiel bruikbaar".
+
+**C. Instellingen bij de hosting (GitHub Pages)**
+- Settings > Pages: custom domain `okure.nl`, **Enforce HTTPS** aan.
+- `www.okure.nl` moet doorsturen naar `okure.nl` (GitHub doet dit vanzelf als `www` een CNAME naar `<gebruiker>.github.io` heeft en het custom domain zonder www is ingesteld). De canonicals wijzen al naar `https://okure.nl/`, dus ook zonder redirect kiest Google het goede adres.
+
+**D. Na 3–7 dagen controleren**
+- Pagina's (Indexering): alles onder "Geïndexeerd". "Alternatieve pagina met correcte canonieke tag" voor `index.html` is normaal.
+- Verbeteringen: Broodkruimels zonder fouten.
+- Prestaties: de eerste zoekopdrachten (nachtzorg, inwonende zorg, 24-uurszorg).
+
+**E. Oud domein (zodra de redirects uit stap 1 staan)**
+- Voeg ook `okurezorggroepsolutions.nl` toe als domeineigendom en gebruik **Instellingen > Adreswijziging** naar okure.nl.
+
+**F. Extra:** importeer de eigendom daarna in Bing Webmaster Tools (knop "Importeren vanuit Google Search Console"); dat dekt ook Bing en de zoekfuncties die erop draaien.
 
 ## 3. Vertrouwen en vindbaarheid (door Okuré)
 

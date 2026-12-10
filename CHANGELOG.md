@@ -1,5 +1,14 @@
 # Wijzigingen
 
+## 10 december 2026 — Klaar voor Google Search Console
+
+- Alle interne links naar de homepage wijzen nu naar `/` en `/en/` in plaats van `index.html`, zodat Google één homepage-adres ziet (logo, menu, footer, broodkruimels, taalwissel).
+- 404-pagina's gebruiken alleen absolute links, ook voor ankers als `#offerte`; ze werken vanaf elke ontbrekende URL.
+- Verificatie: domeineigendom via DNS is de voorkeur. Voor de HTML-tagmethode staat er een `GSC_TOKEN` in `build_b.py`; de lege, uitgecommentarieerde placeholder-tag is uit de pagina's gehaald.
+- Sitemap opnieuw gegenereerd (34 URL's met hreflang, lastmod vandaag).
+- Gecontroleerd: elke sitemap-URL heeft een gelijke canonical, wederzijdse hreflang, geen noindex; structured data (MedicalBusiness, WebSite, WebPage, BreadcrumbList, FAQPage, Service) zonder fouten; FAQ-schema alleen waar de vragen zichtbaar zijn.
+- `ops/README.md`: stappenplan Search Console (verificatie, sitemap, indexering aanvragen in volgorde, hostinginstellingen, controle na een week, adreswijziging oud domein, Bing).
+
 ## 7 december 2026 (laat) — Antwoorden van Ellen verwerkt
 
 | Wat | Waar |
