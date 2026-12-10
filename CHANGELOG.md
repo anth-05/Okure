@@ -1,5 +1,10 @@
 # Wijzigingen
 
+## 10 december 2026 — Favicon voor Google
+
+- Extra icon-tags op alle pagina's: 192×192 en 48×48 PNG (Google wil een vierkant icoon van minstens 48×48 px, bij voorkeur een veelvoud van 48). `favicon.ico` (48×48) en de SVG bleven staan.
+- Google toont het icoon pas nadat de homepage opnieuw is gecrawld; dat versnelt via Search Console > URL-inspectie > Indexering aanvragen voor https://okure.nl/.
+
 ## 10 december 2026 — Klaar voor Google Search Console
 
 - Alle interne links naar de homepage wijzen nu naar `/` en `/en/` in plaats van `index.html`, zodat Google één homepage-adres ziet (logo, menu, footer, broodkruimels, taalwissel).
