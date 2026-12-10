@@ -2,7 +2,7 @@
 
 ## 2026-12-10 · Formulieren versturen echt
 
-- De vier formulieren (zorgaanvraag, verwijzers, zakelijke offerte, sollicitatie; NL en EN) sturen het bericht nu via de server van Branch (`https://branch.nu/api/forms/okure`) rechtstreeks per e-mail naar infookure@gmail.com, in plaats van het mailprogramma van de bezoeker te openen.
+- De vier formulieren (zorgaanvraag, verwijzers, zakelijke offerte, sollicitatie; NL en EN) sturen het bericht nu via de server van Branch (`https://www.branch.nu/api/forms/okure`) rechtstreeks per e-mail naar infookure@gmail.com, in plaats van het mailprogramma van de bezoeker te openen.
 - Na versturen: een echte bevestiging. Lukt het niet, dan ziet de bezoeker het telefoonnummer, WhatsApp en een knop om het alsnog via e-mail te sturen.
 - Verborgen spamveld (honeypot) toegevoegd.
 - Privacytekst: formulieren gaan via de server van Branch en worden daar niet bewaard.
