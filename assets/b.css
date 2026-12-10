@@ -521,3 +521,10 @@ input,textarea,select{caret-color:var(--brick)}
 .hd.solid .lng a{color:var(--muted)}
 .hd.solid .lng a{opacity:1;color:var(--muted)}
 .hd.solid .lng a:hover{color:var(--ink)}
+/* v7: forms post to the relay */
+.form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form .senderr{background:rgba(196,60,40,.18);border-radius:12px;padding:14px;margin:0}
+.form .senderr[hidden]{display:none}
+.form .senderr a,.form .linkbtn{color:inherit;text-decoration:underline}
+.form .linkbtn{background:none;border:0;padding:0;font:inherit;cursor:pointer}
+.form button[aria-busy="true"]{opacity:.6;cursor:progress}
