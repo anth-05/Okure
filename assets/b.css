@@ -540,3 +540,6 @@ input,textarea,select{caret-color:var(--brick)}
 .arealist.towns li:not(:last-child)::before{background:var(--light);box-shadow:0 0 0 3px rgba(244,195,78,.25)}
 .area .mapbox:has(.gmap){max-width:600px}
 .map.gmap{-webkit-mask-image:none;mask-image:none;border-radius:20px;display:block}
+/* v9: three featured services in one row */
+@media (min-width:900px){.feats:has(> :nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}.feats:has(> :nth-child(3)) > :first-child{grid-column:auto}}
+@media (min-width:900px){.feats:has(> :nth-child(3)) .feat b{font-size:clamp(1.6rem,2.1vw,2.1rem);padding-right:56px}}
