@@ -1,5 +1,12 @@
 # Wijzigingen
 
+## 2026-12-11 · Feedback Ellen, ronde 1
+
+- Home: H1 'Particuliere nachtzorg, dagzorg en 24-uurszorg aan huis'; nachtzorg, dag- en avondzorg en 24-uurszorg als drie hoofddiensten; 'Landelijk inzetbaar'.
+- 'Zorg aan huis' heet nu 'Dag- en avondzorg' (URL ongewijzigd).
+- Werkgebied: basis Gooi en Noord-Holland, landelijk inzetbaar.
+- Detachering minder prominent op de home; verwijzers krijgen een eigen kaart.
+
 ## 2026-12-11 · Werkgebied: nachtzorg in het Gooi
 
 - Nieuwe pagina nachtzorg-het-gooi.html (EN: night-care-het-gooi.html) voor mensen in het Gooi: Hilversum, Huizen, Bussum, Naarden, Laren, Blaricum en Eemnes, met een getekende regiokaart zonder adrespunt. Okuré werkt daarnaast door heel Nederland, in overleg.
