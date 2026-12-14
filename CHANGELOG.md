@@ -1,5 +1,12 @@
 # Wijzigingen
 
+## 2026-12-14 · Over ons: het verhaal van Ellen Okyere
+
+- Over ons (NL en EN) vertelt nu het verhaal van oprichter Ellen Okyere: waarom Okuré bestaat, wat ze in de zorg zag, de oprichting, missie en visie. Tekst van Ellen, geredigeerd voor de website.
+- Oprichter als Person in de gestructureerde gegevens.
+- Waarde 'Wakker' aangepast: Okuré biedt waakdiensten én slaapdiensten.
+- 's nachts / 's avonds breken niet meer over twee regels.
+
 ## 2026-12-14 · Favicon met het nieuwe logo
 
 - Alle icoontjes (favicon.ico, favicon.svg, 16/32/48 px, Apple-icoon, app-iconen 192/512, maskable, Safari) opnieuw gemaakt uit het nieuwe beeldmerk: de O met de maan, op navy. Het oude blaadje is weg.
