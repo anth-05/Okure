@@ -1,5 +1,9 @@
 # Wijzigingen
 
+## 2026-12-14 · Favicon met het nieuwe logo
+
+- Alle icoontjes (favicon.ico, favicon.svg, 16/32/48 px, Apple-icoon, app-iconen 192/512, maskable, Safari) opnieuw gemaakt uit het nieuwe beeldmerk: de O met de maan, op navy. Het oude blaadje is weg.
+
 ## 2026-12-11 · Feedback Ellen, ronde 1
 
 - Home: H1 'Particuliere nachtzorg, dagzorg en 24-uurszorg aan huis'; nachtzorg, dag- en avondzorg en 24-uurszorg als drie hoofddiensten; 'Landelijk inzetbaar'.
