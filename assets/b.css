@@ -543,3 +543,5 @@ input,textarea,select{caret-color:var(--brick)}
 /* v9: three featured services in one row */
 @media (min-width:900px){.feats:has(> :nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}.feats:has(> :nth-child(3)) > :first-child{grid-column:auto}}
 @media (min-width:900px){.feats:has(> :nth-child(3)) .feat b{font-size:clamp(1.6rem,2.1vw,2.1rem);padding-right:56px}}
+/* v10: odd last card in an equal two-column card row spans the full width */
+@media (min-width:900px){.sides.eq > :last-child:nth-child(odd):not(:first-child){grid-column:1/-1}}
