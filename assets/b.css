@@ -545,3 +545,21 @@ input,textarea,select{caret-color:var(--brick)}
 @media (min-width:900px){.feats:has(> :nth-child(3)) .feat b{font-size:clamp(1.6rem,2.1vw,2.1rem);padding-right:56px}}
 /* v10: odd last card in an equal two-column card row spans the full width */
 @media (min-width:900px){.sides.eq > :last-child:nth-child(odd):not(:first-child){grid-column:1/-1}}
+/* v11: Over ons, het verhaal van de oprichter */
+.story .read{max-width:44rem;margin:0 auto}
+.story .ch + .ch{margin-top:clamp(56px,8vw,96px)}
+.story .ch h2{font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.08;margin-bottom:28px;text-wrap:balance}
+.story .ch p{font-size:1.125rem;line-height:1.7;margin:0 0 1.15em;max-width:65ch}
+.story .ch:first-child p:first-of-type{font-size:clamp(1.25rem,2vw,1.45rem);line-height:1.55}
+.story .pull{margin:clamp(56px,8vw,96px) 0 0;padding:clamp(28px,4vw,44px) 0 0;border-top:2px solid var(--ink)}
+.story .pull p{font-size:clamp(1.6rem,3.2vw,2.5rem);line-height:1.2;font-weight:300;letter-spacing:-.01em;text-wrap:balance;margin:0}
+.mv .mvg{display:grid;gap:clamp(40px,6vw,80px)}
+@media (min-width:900px){.mv .mvg{grid-template-columns:1fr 1fr}}
+.mv .mvc h2{font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.08;margin-bottom:24px}
+.mv .mvc p{font-size:1.08rem;line-height:1.7;margin:0 0 1em;max-width:60ch}
+.mv .mvc p:first-of-type{font-size:clamp(1.2rem,1.8vw,1.35rem);line-height:1.5;font-weight:600}
+.mv .closing{margin:clamp(64px,9vw,112px) 0 0;max-width:52rem}
+.mv .closing blockquote{margin:0}
+.mv .closing blockquote p{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.18;font-weight:700;letter-spacing:-.015em;text-wrap:balance;margin:0}
+.mv .closing figcaption{margin-top:24px;display:flex;flex-direction:column;gap:2px;font-size:1rem}
+.mv .closing figcaption span{color:var(--muted)}
