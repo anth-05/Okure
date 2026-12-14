@@ -1,5 +1,9 @@
 # Wijzigingen
 
+## 2026-12-14 · Favicon met het nieuwe logo
+
+- Alle icoontjes (favicon.ico, favicon.svg, 16/32/48 px, Apple-icoon, app-iconen 192/512, maskable, Safari) opnieuw gemaakt uit het nieuwe beeldmerk: de O met de maan, op navy. Het oude blaadje is weg.
+
 ## 2026-12-11 · Gids: uitlegpagina's voor SEO
 
 - Nieuwe gids (gids.html / en/guide.html) met vijf uitlegpagina's, NL en EN: wat kost nachtzorg thuis, zorg met of zonder indicatie, nachtzorg bij dementie, overbelaste mantelzorger, thuis na het ziekenhuis.
