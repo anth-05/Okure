@@ -1,5 +1,11 @@
 # Wijzigingen
 
+## 2026-12-17 · Werkgebied: regio Utrecht
+
+- Nieuwe pagina nachtzorg-utrecht.html (EN: night-care-utrecht.html): Utrecht-Oost, Bosch en Duin, Bilthoven, Zeist, de Utrechtse Heuvelrug, Breukelen en Baarn, met regiokaart zonder adres.
+- Homepage-titel 'Nachtzorg & dagzorg · Amsterdam, Gooi & Utrecht · Okuré'; werkgebied, footer, vragen, contactpagina en advertentiepagina noemen nu ook de regio Utrecht. Amsterdam- en Gooi-pagina linken naar Utrecht.
+- Menu: Over Okuré → Werkgebied: Utrecht. Sitemap 52 URL's.
+
 ## 2026-12-17 · Landingspagina voor Google Ads
 
 - Nieuwe pagina adviesgesprek.html met één doel: bellen of een adviesgesprek aanvragen. Groot telefoonnummer bovenaan, met de belofte dat de zorg vaak binnen één à twee dagen kan starten. Bezoekers worden met 'u' aangesproken (brandbook p. 8).
