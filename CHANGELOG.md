@@ -1,5 +1,11 @@
 # Wijzigingen
 
+## 2026-12-17 · Werkgebied: Amsterdam en omgeving
+
+- Nieuwe pagina nachtzorg-amsterdam.html (EN: night-care-amsterdam.html) met Ellens lijst: 12 delen van Amsterdam en 12 plaatsen eromheen (Amstelveen t/m Haarlem), met een getekende regiokaart zonder adres.
+- Het Gooi blijft. Home (titel, beschrijving), werkgebied-kaart, footer en vragen noemen nu Amsterdam en omgeving én het Gooi, landelijk inzetbaar.
+- In het menu onder Over Okuré; sitemap 50 URL's; Service-schema met areaServed per plaats.
+
 ## 2026-12-14 · Over ons: het verhaal van Ellen Okyere
 
 - Over ons (NL en EN) vertelt nu het verhaal van oprichter Ellen Okyere: waarom Okuré bestaat, wat ze in de zorg zag, de oprichting, missie en visie. Tekst van Ellen, geredigeerd voor de website.

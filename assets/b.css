@@ -563,3 +563,17 @@ input,textarea,select{caret-color:var(--brick)}
 .mv .closing blockquote p{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.18;font-weight:700;letter-spacing:-.015em;text-wrap:balance;margin:0}
 .mv .closing figcaption{margin-top:24px;display:flex;flex-direction:column;gap:2px;font-size:1rem}
 .mv .closing figcaption span{color:var(--muted)}
+/* v12: Amsterdam service area */
+.amscols{display:grid;gap:28px;margin-top:24px}
+@media (min-width:600px){.amscols{grid-template-columns:1fr 1fr}}
+.amscols h3{font-size:1.05rem;margin:0 0 10px}
+.amscols .arealist.towns{grid-template-columns:1fr;margin-top:0}
+.amscols .arealist.towns li:last-child{grid-column:auto}
+.amscols .arealist.towns li:last-child::before{background:var(--light);box-shadow:0 0 0 3px rgba(244,195,78,.25)}
+.gmap.amap .tw text{font-size:5.6px}
+.gmap.amap .tw.big text{font-size:8px}
+.gmap.amap .tw.big circle{fill:var(--light)}
+.map .gooi.ams ellipse{fill:rgba(159,216,198,.14);stroke:var(--mint);stroke-width:1.5;stroke-dasharray:5 5}
+.area p a.link{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.amscols .arealist.towns li:last-child{color:inherit;opacity:1}
+.amscols .arealist.towns li:last-child{color:#fff;font-weight:inherit}
