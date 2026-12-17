@@ -51,7 +51,7 @@ if(mb&&mn){mb.addEventListener('click',function(){setMenu(mn.hidden)});
  d.addEventListener('click',function(e){if(!mn.hidden&&!hd.contains(e.target))setMenu(false)});
  addEventListener('resize',function(){if(innerWidth>=1180&&!mn.hidden)setMenu(false)})}
 // --- header solid after the scene
-function hdState(){if(!scene||(mn&&!mn.hidden)){hd.classList.add('solid');return}hd.classList.toggle('solid',scrollY>scene.offsetHeight-80)}
+function hdState(){if(!hd)return;if(!scene||(mn&&!mn.hidden)){hd.classList.add('solid');return}hd.classList.toggle('solid',scrollY>scene.offsetHeight-80)}
 addEventListener('scroll',hdState,{passive:true});hdState();
 
 // --- hours: pinned sideways scroll on wide screens

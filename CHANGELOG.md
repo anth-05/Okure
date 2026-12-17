@@ -1,5 +1,12 @@
 # Wijzigingen
 
+## 2026-12-17 · Landingspagina voor Google Ads
+
+- Nieuwe pagina adviesgesprek.html met één doel: bellen of een adviesgesprek aanvragen. Groot telefoonnummer bovenaan, met de belofte dat de zorg vaak binnen één à twee dagen kan starten. Bezoekers worden met 'u' aangesproken (brandbook p. 8).
+- Geen menu (alleen logo en telefoon), vaste bel-balk op de telefoon, formulier via de Branch-server naar infookure@gmail.com (onderwerp toont dat het via deze pagina kwam).
+- noindex, niet in het menu of de sitemap: alleen voor advertenties.
+- Beschrijving contactpagina bijgewerkt (Amsterdam e.o., het Gooi, landelijk).
+
 ## 2026-12-17 · Werkgebied: Amsterdam en omgeving
 
 - Nieuwe pagina nachtzorg-amsterdam.html (EN: night-care-amsterdam.html) met Ellens lijst: 12 delen van Amsterdam en 12 plaatsen eromheen (Amstelveen t/m Haarlem), met een getekende regiokaart zonder adres.
