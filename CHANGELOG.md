@@ -1,5 +1,9 @@
 # Wijzigingen
 
+## 2026-12-20 · Google Analytics aan
+
+- GA4-ID G-DH80SDPHH8 ingevuld in assets/track.js. De cookiemelding verschijnt nu en Analytics meet pas na toestemming. Google Ads blijft uit tot het AW-ID er is.
+
 ## 2026-12-20 · U-vorm en Google-meting
 
 - Alle Nederlandse pagina's spreken bezoekers aan met 'u' in plaats van 'je' (ook titels, beschrijvingen, formulieren en gestructureerde gegevens). Vragen met 'jullie' noemen nu Okuré.
