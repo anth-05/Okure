@@ -3,7 +3,7 @@
 Hoogwaardige zorg en ondersteuning thuis, met particuliere nachtzorg als specialisatie. Voornamelijk Noord-Holland en het Gooi, ook daarbuiten.
 
 Zie [CHANGELOG.md](CHANGELOG.md) voor wat er per versie is veranderd, en `brand/logo-varianten/` voor de logo-opties.
-Static site: plain HTML, CSS and a little JavaScript. No build step, no dependencies, no third-party requests.
+Static site: plain HTML, CSS and a little JavaScript. No build step, no dependencies. Google measurement (`assets/track.js`) only loads after the visitor consents, and is off until the IDs are filled in.
 
 ## Structure
 
@@ -28,6 +28,7 @@ en/                        English versions of every page
 assets/theme.css      ALL brand colours + fonts (edit here)
 assets/b.css          Layout and components
 assets/b.js           Scroll scene (day to night), sideways hours, back-to-top, form
+assets/track.js       Google Analytics 4 + Google Ads conversions, behind a cookie notice (see "Google measurement")
 assets/fonts/         Montserrat (self-hosted, OFL licence)
 assets/logo/          Logo "woordmerk met maan" (text as outlines, no font needed): logo (with tagline, -en = English tagline) / woordmerk / beeldmerk, each in kleur / navy / wit; okure-logo-kleur.png for search engines and email
 assets/*.png, favicon.ico, favicon.svg, safari-pinned-tab.svg, site.webmanifest, browserconfig.xml   Icons
@@ -71,6 +72,14 @@ Owner checklist (cannot be done in code):
 - [ ] Move away from Gmail for care requests to a business mailbox under a processing agreement (verwerkersovereenkomst, AVG); same for any form service (EU-hosted, with a honeypot/spam filter).
 - [ ] Optional, strongest: put the domain behind Cloudflare (free) to send real HTTP headers: `Strict-Transport-Security`, `X-Content-Type-Options: nosniff`, `frame-ancestors 'none'`, `Permissions-Policy`.
 - [ ] Renew `Expires` in `.well-known/security.txt` before 2027-12-01.
+
+## Google measurement
+
+Off by default. To switch it on, fill in `CFG` at the top of `assets/track.js`: the GA4 ID (`G-...`), the Google Ads ID (`AW-...`) and the conversion labels from Google Ads. The cookie notice then appears by itself.
+
+Counted: clicks on Okuré's phone number (`bel_klik`), clicks on WhatsApp (`whatsapp_klik`) and sent care, referral and quote forms (`formulier_verzonden`). Job applications are not counted. Form content is never sent to Google and personalised ads are off.
+
+Use either the Google Ads labels or imported GA4 events as conversions, not both, otherwise leads count twice.
 
 ## TODO before going live (owner / client)
 

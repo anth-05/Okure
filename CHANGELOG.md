@@ -1,5 +1,11 @@
 # Wijzigingen
 
+## 2026-12-20 · U-vorm en Google-meting
+
+- Alle Nederlandse pagina's spreken bezoekers aan met 'u' in plaats van 'je' (ook titels, beschrijvingen, formulieren en gestructureerde gegevens). Vragen met 'jullie' noemen nu Okuré.
+- Google Analytics en Google Ads voorbereid in assets/track.js: telefoonklikken, WhatsApp-klikken en verzonden aanvragen. Laadt pas na toestemming en staat uit tot de ID's zijn ingevuld.
+- Cookiemelding met gelijkwaardige knoppen en 'Cookie-instellingen' in de footer (NL en EN). Privacyverklaring en beveiligingsbeleid (CSP) aangepast.
+
 ## 2026-12-17 · Werkgebied: regio Utrecht
 
 - Nieuwe pagina nachtzorg-utrecht.html (EN: night-care-utrecht.html): Utrecht-Oost, Bosch en Duin, Bilthoven, Zeist, de Utrechtse Heuvelrug, Breukelen en Baarn, met regiokaart zonder adres.
