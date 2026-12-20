@@ -1,5 +1,31 @@
 # Wijzigingen
 
+## 2026-12-17 · Werkgebied: regio Utrecht
+
+- Nieuwe pagina nachtzorg-utrecht.html (EN: night-care-utrecht.html): Utrecht-Oost, Bosch en Duin, Bilthoven, Zeist, de Utrechtse Heuvelrug, Breukelen en Baarn, met regiokaart zonder adres.
+- Homepage-titel 'Nachtzorg & dagzorg · Amsterdam, Gooi & Utrecht · Okuré'; werkgebied, footer, vragen, contactpagina en advertentiepagina noemen nu ook de regio Utrecht. Amsterdam- en Gooi-pagina linken naar Utrecht.
+- Menu: Over Okuré → Werkgebied: Utrecht. Sitemap 52 URL's.
+
+## 2026-12-17 · Landingspagina voor Google Ads
+
+- Nieuwe pagina adviesgesprek.html met één doel: bellen of een adviesgesprek aanvragen. Groot telefoonnummer bovenaan, met de belofte dat de zorg vaak binnen één à twee dagen kan starten. Bezoekers worden met 'u' aangesproken (brandbook p. 8).
+- Geen menu (alleen logo en telefoon), vaste bel-balk op de telefoon, formulier via de Branch-server naar infookure@gmail.com (onderwerp toont dat het via deze pagina kwam).
+- noindex, niet in het menu of de sitemap: alleen voor advertenties.
+- Beschrijving contactpagina bijgewerkt (Amsterdam e.o., het Gooi, landelijk).
+
+## 2026-12-17 · Werkgebied: Amsterdam en omgeving
+
+- Nieuwe pagina nachtzorg-amsterdam.html (EN: night-care-amsterdam.html) met Ellens lijst: 12 delen van Amsterdam en 12 plaatsen eromheen (Amstelveen t/m Haarlem), met een getekende regiokaart zonder adres.
+- Het Gooi blijft. Home (titel, beschrijving), werkgebied-kaart, footer en vragen noemen nu Amsterdam en omgeving én het Gooi, landelijk inzetbaar.
+- In het menu onder Over Okuré; sitemap 50 URL's; Service-schema met areaServed per plaats.
+
+## 2026-12-14 · Over ons: het verhaal van Ellen Okyere
+
+- Over ons (NL en EN) vertelt nu het verhaal van oprichter Ellen Okyere: waarom Okuré bestaat, wat ze in de zorg zag, de oprichting, missie en visie. Tekst van Ellen, geredigeerd voor de website.
+- Oprichter als Person in de gestructureerde gegevens.
+- Waarde 'Wakker' aangepast: Okuré biedt waakdiensten én slaapdiensten.
+- 's nachts / 's avonds breken niet meer over twee regels.
+
 ## 2026-12-14 · Favicon met het nieuwe logo
 
 - Alle icoontjes (favicon.ico, favicon.svg, 16/32/48 px, Apple-icoon, app-iconen 192/512, maskable, Safari) opnieuw gemaakt uit het nieuwe beeldmerk: de O met de maan, op navy. Het oude blaadje is weg.
