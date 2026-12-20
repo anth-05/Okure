@@ -634,3 +634,15 @@ input,textarea,select{caret-color:var(--brick)}
 .area .arealist.towns.utrl li:last-child{color:#fff;font-weight:600}
 .area .btnrow{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:8px}
 .area .btnrow a.link{color:#fff;font-weight:700;text-decoration:none}
+
+/* cookiemelding (assets/track.js), alleen zichtbaar als Google-meting aan staat */
+.ck{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:560px;padding:18px 20px;border-radius:16px;background:#fff;color:var(--ink);box-shadow:0 10px 40px rgba(7,18,36,.28);font-size:.95rem;line-height:1.5}
+.ck p{margin:0 0 14px}.ck a{color:inherit;text-decoration:underline}
+.ck-b{display:flex;gap:10px}
+.ck-b button{flex:1;min-height:48px;padding:0 16px;border-radius:12px;border:1.5px solid var(--brick);background:#fff;color:var(--brick);font:700 .95rem/1 var(--sans);cursor:pointer}
+@media (hover:hover){.ck-b button:hover{background:var(--brick);color:#fff}}
+.ck-b button:focus-visible,.ck-set:focus-visible{outline:3px solid var(--light);outline-offset:2px}
+.ck-set{margin-left:14px;padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
+@media (max-width:899px){body:has(.lpbar) .ck{bottom:calc(80px + env(safe-area-inset-bottom))}}
+.ck~.totop{visibility:hidden}
+@media print{.ck{display:none}}

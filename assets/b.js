@@ -122,7 +122,8 @@ d.querySelectorAll('form.form').forEach(function(f){
     fetch(f.dataset.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(c.data)})
       .then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})
       .then(function(res){if(!res||!res.success)throw new Error('fail');
-        f.reset();if(ok){ok.style.display='block';ok.focus()}})
+        f.reset();if(ok){ok.style.display='block';ok.focus()}
+        d.dispatchEvent(new CustomEvent('okure:verzonden',{detail:f.dataset.form}))})
       .catch(function(){if(err){err.hidden=false}else{mailFallback(f)}})
       .then(function(){btn.disabled=false;btn.removeAttribute('aria-busy')});
   });
