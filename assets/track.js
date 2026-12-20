@@ -3,7 +3,7 @@
 // geen cookiemelding, geen verzoek aan Google.
 (function(){
 var CFG={
-  ga4:'',                                  // bijv. 'G-XXXXXXXXXX'
+  ga4:'G-DH80SDPHH8',                      // Google Analytics 4 (property Okuré)
   ads:'',                                  // bijv. 'AW-123456789'
   labels:{call:'',whatsapp:'',form:''}     // conversielabels uit Google Ads (het deel na de schuine streep)
 };
