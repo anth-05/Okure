@@ -100,7 +100,7 @@ d.addEventListener('keydown',function(e){if(e.key==='Escape'&&dds.some(function(
 
 // --- forms: send to Branch's form relay; if that fails, offer phone/WhatsApp or the email fallback
 function collect(f){var data={},lines=[],seen={};
-  [].forEach.call(f.elements,function(el){if(!el.name||seen[el.name])return;seen[el.name]=1;
+  [].forEach.call(f.elements,function(el){if(!el.name||seen[el.name]||el.type==='file')return;seen[el.name]=1;
     if(el.type==='radio'){var c=f.querySelector('input[name="'+el.name+'"]:checked');if(c){data[el.name]=c.value;lines.push(c.value)}return}
     var v=String(el.value).slice(0,+el.getAttribute('maxlength')||1500);data[el.name]=v;
     if(el.name==='website')return;
@@ -117,9 +117,13 @@ d.querySelectorAll('form.form').forEach(function(f){
     e.preventDefault();
     if(!f.dataset.endpoint||!window.fetch){mailFallback(f);return}
     var c=collect(f);c.data.form=f.dataset.form;c.data.lang=f.dataset.lang;c.data.page=location.pathname;
+    var fi=f.querySelector('input[type="file"]'),file=fi&&fi.files&&fi.files[0];
+    if(file&&(file.size>(+fi.dataset.max||4194304)||!/\.(pdf|docx?)$/i.test(file.name))){fi.setCustomValidity('x');fi.reportValidity();fi.setCustomValidity('');return}
     if(err)err.hidden=true;if(ok)ok.style.display='none';
     btn.disabled=true;btn.setAttribute('aria-busy','true');
-    fetch(f.dataset.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(c.data)})
+    (file?new Promise(function(res,rej){var r=new FileReader();r.onload=function(){res(String(r.result).split(',')[1]||'')};r.onerror=rej;r.readAsDataURL(file)}):Promise.resolve(''))
+      .then(function(b64){if(b64)c.data[fi.name]={name:file.name,data:b64};
+        return fetch(f.dataset.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(c.data)})})
       .then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})
       .then(function(res){if(!res||!res.success)throw new Error('fail');
         f.reset();if(ok){ok.style.display='block';ok.focus()}

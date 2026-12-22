@@ -1,5 +1,37 @@
 # Wijzigingen
 
+## 2026-12-22 · Websiteverbeterplan Ellen (binnen het bestaande ontwerp)
+
+- Homepage: "foto volgt" weg, Zo werkt het en de vijf nachtmomenten zorgvuldiger verwoord, regel over evaluatie en een blok "Betrokken, ook op afstand". Vergelijkingstabel neutraler ("Via reguliere financiering").
+- Nachtzorg: geen absolute beloftes meer bij dementie en valrisico; hulpmiddelen genoemd "waar passend".
+- Adviesgesprekpagina: kop en tekst consequent (vaak binnen 24–48 uur, afhankelijk van zorgvraag en beschikbaarheid), vier vertrouwenspunten, champagnegouden belknop, formulierkop "Laat ons u terugbellen".
+- 24-uurszorg, inwonende zorg, dementie, specialistische zorg en zorgorganisaties: rooster, rust, hulpmiddelen en samenstelling van het zorgteam toegelicht.
+- Verwijzers: keuze tussen "Cliënt aanmelden" en "Kennismaken als verwijzer".
+- Werken bij: cv is optioneel.
+- Alles ook op de Engelse pagina's.
+
+## 2026-12-22 · Formulieren: woonplaats, wanneer en cv
+
+- Adviesgesprek en contact: nieuwe velden "Woonplaats of postcode" en "Wanneer heeft u zorg nodig?" (Vandaag, Binnen 48 uur, Binnen 1 week, Later / in overleg). Knop op de adviesgesprekpagina: "Bel mij terug".
+- Werken bij: sollicitatieformulier volgens Ellens concept: volledige naam, e-mailadres, telefoon, functie, opleiding, cv (PDF of Word, max. 4 MB) en korte motivatie. Knop: "Sollicitatie indienen".
+- Het cv gaat alleen per e-mail naar Okuré en wordt nergens bewaard; privacyverklaring aangevuld.
+- E-mailadres overal infookure@gmail.com → info@okure.nl (contact, footer, privacy, gegevens voor Google, security.txt).
+- Werkt pas na de update van het Branch-formulierenadres (Branch PR #19).
+
+## 2026-12-22 · Spelling en grammatica
+
+- Komma's verbeterd ("Wat er gebeurde, gaat …", geen komma na "Bij een waakdienst", puntkomma bij "uw wensen staan voorop").
+- Tijden in Nederlandse notatie: 20.00 uur en 22.00 uur.
+- Eenheid in schrijfwijze: "zo veel als nodig", "dag-en-nachtritme", "de een", "bij een crisis", "zo snel mogelijk".
+- Afkortingen uitgeschreven: "onder andere", "Amsterdam en omgeving".
+- Zin over verpleegkundigen (nachtzorg, specialistische zorg) loopt nu logisch.
+- Engels: een paar stroeve zinnen herschreven (betalen, medische gegevens, mantelzorg, formulierbevestiging).
+- Menu: "Werkgebied: Gooi" (en "Service area: Gooi"), op verzoek van Jael.
+- Wat kost nachtzorg: "Wat er 's nachts gebeurt" vervangen door Ellens tekst "De aard en intensiteit van de zorg".
+- Werken bij: "Wat we vragen" wordt "Onze kwaliteitseisen" met Ellens zes punten.
+- Over ons: plaatshouders voor teamfoto's weggehaald tot er echte foto's zijn.
+- Contact: kop formeler ("Wij denken graag met u mee.").
+
 ## 2026-12-20 · Google Analytics aan
 
 - GA4-ID G-DH80SDPHH8 ingevuld in assets/track.js. De cookiemelding verschijnt nu en Analytics meet pas na toestemming. Google Ads blijft uit tot het AW-ID er is.

@@ -646,3 +646,13 @@ input,textarea,select{caret-color:var(--brick)}
 @media (max-width:899px){body:has(.lpbar) .ck{bottom:calc(80px + env(safe-area-inset-bottom))}}
 .ck~.totop{visibility:hidden}
 @media print{.ck{display:none}}
+
+.form input[type=file]{font:400 .95rem/1.4 var(--sans);padding:12px 14px;border-radius:12px;border:1.5px dashed rgba(255,255,255,.35);background:rgba(255,255,255,.06);color:#fff;width:100%}
+.form input[type=file]::file-selector-button{font:700 .9rem/1 var(--sans);margin-right:12px;padding:10px 14px;border-radius:999px;border:0;background:#fff;color:var(--ink);cursor:pointer}
+.form input[type=file]:user-invalid + .err,.form input[type=email]:user-invalid + .err{display:block}
+.form .opt{font-weight:400;opacity:.75}
+.seg.seg-when{margin:4px 0 4px}
+.seg.seg-when legend{width:100%}
+.seg legend .opt{display:inline;min-height:0;padding:0;border-radius:0;box-shadow:none;font-size:inherit;font-weight:400;cursor:auto;background:none}
+
+.lp .lptel,.lp .lpbar a:not(.alt){background:#E6CF9F}
