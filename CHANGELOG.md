@@ -8,6 +8,11 @@
 - Afkortingen uitgeschreven: "onder andere", "Amsterdam en omgeving".
 - Zin over verpleegkundigen (nachtzorg, specialistische zorg) loopt nu logisch.
 - Engels: een paar stroeve zinnen herschreven (betalen, medische gegevens, mantelzorg, formulierbevestiging).
+- Menu: "Werkgebied: Gooi" (en "Service area: Gooi"), op verzoek van Jael.
+- Wat kost nachtzorg: "Wat er 's nachts gebeurt" vervangen door Ellens tekst "De aard en intensiteit van de zorg".
+- Werken bij: "Wat we vragen" wordt "Onze kwaliteitseisen" met Ellens zes punten.
+- Over ons: plaatshouders voor teamfoto's weggehaald tot er echte foto's zijn.
+- Contact: kop formeler ("Wij denken graag met u mee.").
 
 ## 2026-12-20 · Google Analytics aan
 
