@@ -654,3 +654,5 @@ input,textarea,select{caret-color:var(--brick)}
 .seg.seg-when{margin:4px 0 4px}
 .seg.seg-when legend{width:100%}
 .seg legend .opt{display:inline;min-height:0;padding:0;border-radius:0;box-shadow:none;font-size:inherit;font-weight:400;cursor:auto;background:none}
+
+.lp .lptel,.lp .lpbar a:not(.alt){background:#E6CF9F}

@@ -1,5 +1,15 @@
 # Wijzigingen
 
+## 2026-12-22 · Websiteverbeterplan Ellen (binnen het bestaande ontwerp)
+
+- Homepage: "foto volgt" weg, Zo werkt het en de vijf nachtmomenten zorgvuldiger verwoord, regel over evaluatie en een blok "Betrokken, ook op afstand". Vergelijkingstabel neutraler ("Via reguliere financiering").
+- Nachtzorg: geen absolute beloftes meer bij dementie en valrisico; hulpmiddelen genoemd "waar passend".
+- Adviesgesprekpagina: kop en tekst consequent (vaak binnen 24–48 uur, afhankelijk van zorgvraag en beschikbaarheid), vier vertrouwenspunten, champagnegouden belknop, formulierkop "Laat ons u terugbellen".
+- 24-uurszorg, inwonende zorg, dementie, specialistische zorg en zorgorganisaties: rooster, rust, hulpmiddelen en samenstelling van het zorgteam toegelicht.
+- Verwijzers: keuze tussen "Cliënt aanmelden" en "Kennismaken als verwijzer".
+- Werken bij: cv is optioneel.
+- Alles ook op de Engelse pagina's.
+
 ## 2026-12-22 · Formulieren: woonplaats, wanneer en cv
 
 - Adviesgesprek en contact: nieuwe velden "Woonplaats of postcode" en "Wanneer heeft u zorg nodig?" (Vandaag, Binnen 48 uur, Binnen 1 week, Later / in overleg). Knop op de adviesgesprekpagina: "Bel mij terug".
