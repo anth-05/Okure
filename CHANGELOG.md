@@ -5,6 +5,7 @@
 - Adviesgesprek en contact: nieuwe velden "Woonplaats of postcode" en "Wanneer heeft u zorg nodig?" (Vandaag, Binnen 48 uur, Binnen 1 week, Later / in overleg). Knop op de adviesgesprekpagina: "Bel mij terug".
 - Werken bij: sollicitatieformulier volgens Ellens concept: volledige naam, e-mailadres, telefoon, functie, opleiding, cv (PDF of Word, max. 4 MB) en korte motivatie. Knop: "Sollicitatie indienen".
 - Het cv gaat alleen per e-mail naar Okuré en wordt nergens bewaard; privacyverklaring aangevuld.
+- E-mailadres overal infookure@gmail.com → info@okure.nl (contact, footer, privacy, gegevens voor Google, security.txt).
 - Werkt pas na de update van het Branch-formulierenadres (Branch PR #19).
 
 ## 2026-12-22 · Spelling en grammatica
