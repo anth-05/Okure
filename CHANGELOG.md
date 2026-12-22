@@ -1,5 +1,14 @@
 # Wijzigingen
 
+## 2026-12-22 · Spelling en grammatica
+
+- Komma's verbeterd ("Wat er gebeurde, gaat …", geen komma na "Bij een waakdienst", puntkomma bij "uw wensen staan voorop").
+- Tijden in Nederlandse notatie: 20.00 uur en 22.00 uur.
+- Eenheid in schrijfwijze: "zo veel als nodig", "dag-en-nachtritme", "de een", "bij een crisis", "zo snel mogelijk".
+- Afkortingen uitgeschreven: "onder andere", "Amsterdam en omgeving".
+- Zin over verpleegkundigen (nachtzorg, specialistische zorg) loopt nu logisch.
+- Engels: een paar stroeve zinnen herschreven (betalen, medische gegevens, mantelzorg, formulierbevestiging).
+
 ## 2026-12-20 · Google Analytics aan
 
 - GA4-ID G-DH80SDPHH8 ingevuld in assets/track.js. De cookiemelding verschijnt nu en Analytics meet pas na toestemming. Google Ads blijft uit tot het AW-ID er is.
