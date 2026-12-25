@@ -1,5 +1,15 @@
 # Wijzigingen
 
+## 25 december 2026: visitekaartje hero verwijderd
+
+- Het kaartje "Ellen Okyere, Oprichter van Okuré" onder de hero op de homepage (NL en EN) is weggehaald. Het citaat met naam op Over ons blijft staan.
+
+## 22 december 2026 (avond): aanspreekvorm homepage
+
+- Hero: de dubbele "u" opgelost; "vaste gezichten waar mogelijk"; een zin toegevoegd voor mensen die zelf zoeken (feedback Jael).
+- Dienstkaarten op de homepage spreken nu de cliënt zelf aan (nachtzorg, dag- en avondzorg, 24-uurszorg, inwonende zorg, specialistische zorg, begeleiding, huishouden). Hoofdtekst blijft gericht op wie de zorg regelt of doorverwijst.
+- Engelse homepage op dezelfde manier aangepast.
+
 ## 2026-12-22 · Websiteverbeterplan Ellen (binnen het bestaande ontwerp)
 
 - Homepage: "foto volgt" weg, Zo werkt het en de vijf nachtmomenten zorgvuldiger verwoord, regel over evaluatie en een blok "Betrokken, ook op afstand". Vergelijkingstabel neutraler ("Via reguliere financiering").
