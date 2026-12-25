@@ -1,5 +1,9 @@
 # Wijzigingen
 
+## 25 december 2026: visitekaartje hero verwijderd
+
+- Het kaartje "Ellen Okyere, Oprichter van Okuré" onder de hero op de homepage (NL en EN) is weggehaald. Het citaat met naam op Over ons blijft staan.
+
 ## 22 december 2026 (avond): aanspreekvorm homepage
 
 - Hero: de dubbele "u" opgelost; "vaste gezichten waar mogelijk"; een zin toegevoegd voor mensen die zelf zoeken (feedback Jael).
