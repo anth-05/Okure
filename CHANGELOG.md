@@ -1,5 +1,11 @@
 # Wijzigingen
 
+## 26 december 2026: feedback mentor (Mentor Les)
+
+- Alle URL's zonder ".html" (okure.nl/nachtzorg in plaats van okure.nl/nachtzorg.html): links, canonicals, hreflang, sitemap en de redirectlijst. Oude adressen met .html blijven werken.
+- H1's als één zin "dienst voor doelgroep", volgens de SEO/AEO-landingspagina-visual: homepage, adviesgesprek, nachtzorg, dag- en avondzorg, 24-uurszorg, inwonende zorg, specialistische zorg, begeleiding, zorgorganisaties en de drie regiopagina's (NL en EN).
+- Zorgorganisaties heeft een eigen deelafbeelding ("Detachering van zorgpersoneel, voor zorgorganisaties") in plaats van de consumentenslogan.
+
 ## 25 december 2026: visitekaartje hero verwijderd
 
 - Het kaartje "Ellen Okyere, Oprichter van Okuré" onder de hero op de homepage (NL en EN) is weggehaald. Het citaat met naam op Over ons blijft staan.
