@@ -4,8 +4,8 @@
 (function(){
 var CFG={
   ga4:'G-DH80SDPHH8',                      // Google Analytics 4 (property Okuré)
-  ads:'',                                  // bijv. 'AW-123456789'
-  labels:{call:'',whatsapp:'',form:''}     // conversielabels uit Google Ads (het deel na de schuine streep)
+  ads:'AW-18645489648',                    // Google Ads (account Okuré 201-732-4229)
+  labels:{call:'ynkSCMmFwtUdEPCv7rpF',whatsapp:'uiDJCMyFwtUdEPCv7rpF',form:'pXYRCMaFwtUdEPCv7rpF'} // conversielabels uit Google Ads
 };
 if(self!==top||(!CFG.ga4&&!CFG.ads)) return;
 var d=document,KEY='okure-toestemming',MAX=180*864e5,PHONE='31684505763';
