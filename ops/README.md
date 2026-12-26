@@ -9,10 +9,10 @@ De oude site (okurezorggroepsolutions.nl, JouwWeb) had vijf pagina's. Elke pagin
 | Oude URL | Nieuwe URL |
 |---|---|
 | / | https://okure.nl/ |
-| /over-ons | https://okure.nl/over-ons.html |
+| /over-ons | https://okure.nl/over-ons |
 | /onze-diensten | https://okure.nl/ (overzicht van alle diensten) |
-| /werkwijze-kwaliteit | https://okure.nl/over-ons.html |
-| /veelgestelde-vragen | https://okure.nl/vragen.html |
+| /werkwijze-kwaliteit | https://okure.nl/over-ons |
+| /veelgestelde-vragen | https://okure.nl/vragen |
 | alle andere paden | https://okure.nl/ |
 
 GitHub Pages kan geen redirects voor een ander domein doen, en JouwWeb kan niet per pagina naar een extern domein doorsturen. Aanpak:
@@ -59,7 +59,7 @@ De site is technisch klaar: 34 URL's in de sitemap (NL + EN, met hreflang), elke
 ## 3. Vertrouwen en vindbaarheid (door Okuré)
 
 - KvK-nummer aanleveren (footer en privacyverklaring).
-- Klachtenfunctionaris en geschilleninstantie aanleveren (verplicht onder de Wkkgz); de pagina klachten.html staat klaar.
+- Klachtenfunctionaris en geschilleninstantie aanleveren (verplicht onder de Wkkgz); de pagina klachten staat klaar.
 - Een e-mailadres op eigen domein (bijv. info@okure.nl). Wij zetten het pas op de site als de mailbox werkt.
 - Google Bedrijfsprofiel aanmaken met dezelfde naam, telefoon en werkgebied als de site (servicegebied, geen adres tonen als er geen bezoekadres is).
 - Echte cliënten en families vragen om een beoordeling op ZorgkaartNederland. Geen beloningen in ruil voor reviews, geen reviews van medewerkers.
