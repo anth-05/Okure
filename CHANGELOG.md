@@ -1,5 +1,11 @@
 # Wijzigingen
 
+## 26 december 2026: Google Ads-conversies
+
+- Google Ads-meting aangezet in `assets/track.js` (AW-18645489648), alleen na toestemming via de cookiemelding.
+- Drie conversies gekoppeld: formulier adviesgesprek verstuurd, klik op bellen en klik op WhatsApp (alle drie primair, één per klik).
+- Achtergrond: Google kan telefoontjes vanuit advertenties in Nederland niet meten (geen doorschakelnummers), daarom meten we de klik op de site.
+
 ## 26 december 2026: feedback mentor (Mentor Les)
 
 - Alle URL's zonder ".html" (okure.nl/nachtzorg in plaats van okure.nl/nachtzorg.html): links, canonicals, hreflang, sitemap en de redirectlijst. Oude adressen met .html blijven werken.
